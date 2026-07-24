@@ -23,6 +23,7 @@ My work sits at the intersection of:
 ----------------------------- | :------------------------------------------------: |
 | [ouro-pass](https://ouro-pass.paopao.studio/) | Cardano-based decentralized identity and subscription infrastructure. <br> Cardano 去中心化身份与订阅基础设施。 |
 | [uxtray](https://utxray.paopao.studio/) | An agent-first debugging tool for Cardano smart contracts. <br> 面向 Cardano 智能合约的 Agent-First 调试工具。 |
+| [ouro-ops](https://ouro-ops.paopao.studio/) | A Cardano stake pool ops CLI for AI agents.<br> 面向 Agent 的 Cardano Stake Pool 运维 CLI。|
 | [cardano-lottery](https://lottery.paopao.studio/) |A decentralized lottery application built on Cardano. <br> 基于 Cardano 构建的去中心化彩票应用。|
 | [voda](https://voda.bubble-studio.xyz/) | An app for following Cardano community and governance updates. <br> 用于了解 Cardano 社区与治理动态的应用。|
 
